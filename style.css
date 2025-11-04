@@ -1,0 +1,245 @@
+:root {
+  --bg: #0f1724;
+  --card: #111826;
+  --accent: #ffcc00;
+  --muted: #9aa4b2;
+  --glass: rgba(255, 255, 255, 0.04);
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Segoe UI, Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg, #071022 0%, #07121a 60%);
+  color: #e6eef6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.45;
+  padding-bottom: 80px;
+}
+
+/* Header */
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 36px;
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(6px);
+  background: linear-gradient(
+    180deg,
+    rgba(7, 18, 34, 0.6),
+    rgba(7, 18, 34, 0.2)
+  );
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  z-index: 40;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 800;
+}
+.logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, var(--accent), #ff8c00);
+  color: #071022;
+  font-weight: 900;
+}
+.nav-links {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+.nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 600;
+}
+.cta {
+  background: var(--accent);
+  color: #071022;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 28px;
+  padding: 48px 36px;
+  align-items: center;
+}
+.hero-card {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.02),
+    rgba(255, 255, 255, 0.01)
+  );
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+h1 {
+  margin: 0 0 10px 0;
+  font-size: 34px;
+  line-height: 1.05;
+}
+p.lead {
+  color: var(--muted);
+  margin: 0 0 18px;
+}
+.big-stats {
+  display: flex;
+  gap: 12px;
+}
+.stat {
+  background: var(--glass);
+  padding: 12px;
+  border-radius: 10px;
+  min-width: 110px;
+  text-align: center;
+}
+.stat .num {
+  font-weight: 800;
+  font-size: 20px;
+  color: var(--accent);
+}
+
+/* Pitch */
+.pitch {
+  background: linear-gradient(180deg, #072033, #041226);
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.pitch .scoreboard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.team {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.crest {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ffffff10, #00000020);
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+}
+
+/* Fixtures & Teams */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 22px;
+}
+.card {
+  background: var(--card);
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.02);
+}
+.fixture {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 18px;
+}
+.img {
+  height: 110px;
+  border-radius: 8px;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Footer */
+footer {
+  margin-top: 36px;
+  padding: 28px 36px;
+  color: var(--muted);
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .nav {
+    padding: 14px;
+  }
+  .hero {
+    padding: 20px;
+  }
+  h1 {
+    font-size: 26px;
+  }
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* small animations */
+.pulse {
+  animation: pulse 2.6s infinite;
+}
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Utility */
+.muted {
+  color: var(--muted);
+}
+a.inline {
+  color: var(--accent);
+  text-decoration: none;
+}

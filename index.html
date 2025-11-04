@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GoalWave — Website Bóng Đá</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">
+      <div class="logo">G</div>
+      <div>
+        <div style="font-size:14px">GoalWave</div>
+        <div style="font-size:11px;color:var(--muted)">Tin tức — Bảng điểm — Lịch thi đấu</div>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="#matches">Lịch Thi Đấu</a>
+      <a href="#teams">Đội</a>
+      <a href="#gallery">Ảnh</a>
+      <a href="#contact" class="cta">Theo dõi</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <section class="hero-card">
+      <h1>Đêm của những bàn thắng — Cập nhật tức thì</h1>
+      <p class="lead">Tin nhanh, lịch thi đấu, và điểm số trực tiếp. Giao diện nhẹ, phù hợp di động và dễ chỉnh sửa.</p>
+
+      <div class="big-stats">
+        <div class="stat">
+          <div class="num">3</div>
+          <div class="muted">Bàn thắng</div>
+        </div>
+        <div class="stat">
+          <div class="num">1</div>
+          <div class="muted">Phút</div>
+        </div>
+        <div class="stat">
+          <div class="num">45'</div>
+          <div class="muted">Hiệp 1</div>
+        </div>
+      </div>
+
+      <div style="margin-top:18px;display:flex;gap:12px">
+        <a class="cta" href="#matches">Xem Lịch</a>
+        <a class="inline" href="#teams">Danh sách đội →</a>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:800">BXH Nhanh</div>
+              <div class="muted" style="font-size:13px">Top 3 hiện tại</div>
+            </div>
+            <div style="text-align:right">
+              <div style="font-weight:800">63</div>
+              <div class="muted">Điểm</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div style="font-weight:800">Cầu thủ nổi bật</div>
+          <div class="muted" style="font-size:13px">Số bàn: 8 — Kiến tạo: 3</div>
+        </div>
+
+        <div class="card">
+          <div style="font-weight:800">Thông báo</div>
+          <div class="muted" style="font-size:13px">Trận khai mạc 20:00, 10/11</div>
+        </div>
+      </div>
+    </section>
+
+    <aside>
+      <div class="pitch card pulse">
+        <div class="scoreboard">
+          <div class="team">
+            <div class="crest">MU</div>
+            <div>
+              <div style="font-weight:800">Manchester U</div>
+              <div class="muted" style="font-size:12px">Home</div>
+            </div>
+          </div>
+
+          <div style="text-align:center">
+            <div style="font-size:28px;font-weight:900">3 — 1</div>
+            <div class="muted" style="font-size:12px">FT</div>
+          </div>
+
+          <div class="team" style="justify-content:flex-end">
+            <div style="text-align:right">
+              <div style="font-weight:800">Liverpool</div>
+              <div class="muted" style="font-size:12px">Away</div>
+            </div>
+            <div class="crest">L</div>
+          </div>
+        </div>
+
+        <div style="margin-top:8px;display:flex;justify-content:space-between;align-items:center">
+          <div class="muted" style="font-size:13px">Sút: 14 — Góc: 6</div>
+          <div style="font-size:12px;font-weight:700;color:var(--accent)">Trận đã kết thúc</div>
+        </div>
+
+        <div style="margin-top:12px;font-size:13px" class="muted">Ghi chú: Rashford ghi 2 bàn — Thẻ đỏ ở phút 78</div>
+      </div>
+
+      <div class="card" style="margin-top:14px">
+        <div style="font-weight:800">Bảng Tin</div>
+        <ul class="muted" style="padding-left:16px;margin:8px 0 0">
+          <li>Chấn thương: De Gea nghiêm trọng</li>
+          <li>HLV tuyên bố thay đổi chiến thuật</li>
+          <li>Vé trận chung kết mở bán</li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <section id="matches" style="padding:0 36px;margin-top:8px">
+    <h2 style="margin:8px 0 12px 0">Lịch Thi Đấu & Kết Quả</h2>
+    <div class="grid-3">
+      <div class="card">
+        <div style="font-weight:800">10/11 — 20:00</div>
+        <div class="fixture" style="margin-top:10px">
+          <div class="team"><div class="crest">AC</div><div style="margin-left:10px">AC Milan</div></div>
+          <div class="muted">VS</div>
+          <div class="team" style="justify-content:flex-end">Real Madrid<div style="margin-left:10px" class="crest">RM</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="font-weight:800">11/11 — 18:30</div>
+        <div class="fixture" style="margin-top:10px">
+          <div class="team"><div class="crest">PSG</div><div style="margin-left:10px">PSG</div></div>
+          <div class="muted">VS</div>
+          <div class="team" style="justify-content:flex-end">Bayern<div style="margin-left:10px" class="crest">B</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="font-weight:800">12/11 — 21:00</div>
+        <div class="fixture" style="margin-top:10px">
+          <div class="team"><div class="crest">BAR</div><div style="margin-left:10px">Barcelona</div></div>
+          <div class="muted">VS</div>
+          <div class="team" style="justify-content:flex-end">Arsenal<div style="margin-left:10px" class="crest">ARS</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="teams" style="padding:24px 36px">
+    <h2 style="margin:8px 0 12px 0">Đội Hàng Đầu</h2>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <!-- Team cards -->
+      <div class="card" style="min-width:200px;flex:1">
+        <div style="display:flex;align-items:center;gap:12px">
+          <div class="crest">RM</div>
+          <div>
+            <div style="font-weight:800">Real Madrid</div>
+            <div class="muted" style="font-size:13px">Hạng 1 • 68 pts</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="min-width:200px;flex:1">
+        <div style="display:flex;align-items:center;gap:12px">
+          <div class="crest">BAR</div>
+          <div>
+            <div style="font-weight:800">Barcelona</div>
+            <div class="muted" style="font-size:13px">Hạng 2 • 64 pts</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="min-width:200px;flex:1">
+        <div style="display:flex;align-items:center;gap:12px">
+          <div class="crest">BAY</div>
+          <div>
+            <div style="font-weight:800">Bayern Munich</div>
+            <div class="muted" style="font-size:13px">Hạng 3 • 61 pts</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" style="padding:0 36px">
+    <h2 style="margin:8px 0 12px 0">Kho Ảnh</h2>
+    <div class="gallery">
+      <div class="img" style="background-image:url('https://images.unsplash.com/photo-1502810190503-8300270f094f?auto=format&fit=crop&w=800&q=60')"></div>
+      <div class="img" style="background-image:url('https://images.unsplash.com/photo-1517927033932-b2f08f5a69a4?auto=format&fit=crop&w=800&q=60')"></div>
+      <div class="img" style="background-image:url('https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=60')"></div>
+      <div class="img" style="background-image:url('https://images.unsplash.com/photo-1529307477550-38f9d8f0b3d4?auto=format&fit=crop&w=800&q=60')"></div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap">
+      <div>
+        <div style="font-weight:800">GoalWave</div>
+        <div class="muted" style="font-size:13px">Website demo — Tạo bởi bạn</div>
+      </div>
+
+      <div style="display:flex;gap:12px;align-items:center">
+        <a href="#" class="muted" style="text-decoration:none">Chính sách</a>
+        <a href="#" class="muted" style="text-decoration:none">Liên hệ</a>
+        <a href="#" class="cta">Đăng ký nhận tin</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Small interactive demo: highlight team on click
+    document.querySelectorAll('.crest').forEach(c=>{
+      c.style.cursor='pointer';
+      c.addEventListener('click',()=>{
+        document.querySelectorAll('.crest').forEach(x=>x.style.boxShadow='none');
+        c.style.boxShadow='0 8px 28px rgba(0,0,0,0.6), 0 0 0 4px rgba(255,204,0,0.06)';
+      });
+    });
+  </script>
+</body>
+</html>
